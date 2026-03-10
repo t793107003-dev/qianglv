@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>强驴小队官网</title>
+    <style>
+        body { font-family: sans-serif; margin: 0; background: #1a1a1a; color: white; text-align: center; }
+        .hero { padding: 50px 20px; background: linear-gradient(180deg, #e67e22, #d35400); }
+        .section { padding: 30px; }
+        input, textarea, button { width: 90%; max-width: 400px; padding: 12px; margin: 10px 0; border-radius: 8px; border: none; }
+        button { background: #e67e22; color: white; font-weight: bold; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <h1>🥾 强驴小队</h1>
+        <p>路在脚下，心在远方</p>
+    </div>
+    <div class="section">
+        <h2>📽️ 精彩瞬间</h2>
+        <p>（视频正在努力加载中...）</p>
+    </div>
+    <div class="section" style="background: #222;">
+        <h2>🗺️ 投稿下一站</h2>
+        <form action="mailto:your-email@example.com" method="post" enctype="text/plain">
+            <input type="text" name="place" placeholder="推荐目的地" required><br>
+            <textarea name="reason" placeholder="推荐理由"></textarea><br>
+            <button type="submit">点击提交建议</button>
+        </form>
+    </div>
+</body>
+</html>
